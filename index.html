@@ -12,32 +12,36 @@
 {"@type":"WebSite","@id":"https://heliacon.github.io/#site","name":"Pete Dainty","alternateName":"Heliacon","url":"https://heliacon.github.io/","inLanguage":"en-GB"},
 {"@type":"ProfilePage","@id":"https://heliacon.github.io/#page","url":"https://heliacon.github.io/","isPartOf":{"@id":"https://heliacon.github.io/#site"},"mainEntity":{"@id":"https://heliacon.github.io/#person"}},
 {"@type":"Person","@id":"https://heliacon.github.io/#person","name":"Pete Dainty","url":"https://heliacon.github.io/","description":"Software engineer, search architect & independent researcher. Former eBay Search Architect and Global Head of SEO at eBay & Hotels.com","sameAs":["https://orcid.org/0009-0009-1796-5064","https://www.linkedin.com/in/petedainty/","https://medium.com/@petedainty","https://github.com/heliacon"]}]}</script>
-<style>:root{--page:#fff;--sunk:#f5f6f8;--ink:#15181d;--ink2:#4b5260;--line:#dfe3e9;--link:#1c5cab;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--page:#101317;--sunk:#191e25;--ink:#e9ecf1;--ink2:#a9b2c0;--line:#2b323c;--link:#7fb2f5}}
+<style>@font-face{font-family:Archivo;src:url(/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(/fonts/libre-franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--page:#fff;--ink:#141413;--ink2:#53524e;--line:#d6d5d0;--yellow:#ffd21f;--under:#e0ac00;--on:#141413;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--page:#161615;--ink:#f0efec;--ink2:#b5b3ab;--line:#393835;--under:#ffd21f}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:72px 24px 48px}
-a{color:var(--link);text-underline-offset:2px}
-h1{font-size:40px;line-height:1.15;margin:0 0 12px}
-.lead{font-size:19px;color:var(--ink2);margin:0 0 48px}
-h2{font-size:22px;line-height:1.3;margin:0 0 8px}
-.main{background:var(--sunk);border:1px solid var(--line);border-radius:12px;padding:28px;margin:0 0 40px}
-.main h2{font-size:28px}
-p{margin:0 0 14px}
-.links{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
-section{margin:0 0 32px}
-footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;font-size:15px}
-:focus-visible{outline:2px solid var(--link);outline-offset:2px}
-@media (max-width:560px){main{padding-top:40px}h1{font-size:33px}.main{padding:20px}}</style></head>
-<body><main>
-<h1>Pete Dainty</h1>
-<p class="lead">Software engineer, search architect &amp; independent researcher. Former eBay Search Architect and Global Head of SEO at eBay &amp; Hotels.com</p>
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 "Libre Franklin","Franklin Gothic Medium",Arial,sans-serif}
+header,main,footer{padding-inline:max(24px,calc((100vw - 860px)/2))}
+header{background:var(--yellow);color:var(--on);padding-block:64px 40px}
+main{padding-block:16px 32px}
+a{color:inherit;text-decoration:underline 2px var(--under);text-underline-offset:3px}main a:hover,footer a:hover{background:var(--yellow);color:var(--on)}
+h1,h2{font-family:Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:88%;line-height:1.1}
+h1{font-size:60px;font-weight:800;margin:0 0 14px}
+h2{font-size:25px;font-weight:750;margin:0 0 8px}
+p{margin:0 0 14px;max-width:66ch}header p{font-size:20px;line-height:1.45;margin:0}
+section{padding:30px 0 18px;border-bottom:1px solid var(--line)}section:last-child{border:0}
+.main h2{font-size:38px}
+ul{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;margin:0 0 14px;padding:0}
+footer{padding-block:0 48px;font-size:16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:560px){header{padding-block:40px 28px}h1{font-size:44px}.main h2{font-size:31px}}</style></head>
+<body><header><h1>Pete Dainty</h1>
+<p>Software engineer, search architect &amp; independent researcher. Former eBay Search Architect and Global Head of SEO at eBay &amp; Hotels.com</p></header>
+<main>
 <section class="main"><h2><a href="/web-data-toolkit/">Web Data Toolkit</a></h2>
-<p>Local first Google Search Console analytics toolkit. Python data pipelines, SQLite, BigQuery compatible schemas and reusable SQL reports for SEO practitioners and AI agents.</p>
-<ul class="links"><li><a href="/web-data-toolkit/quick-start/">Quick start</a></li><li><a href="/web-data-toolkit/reports/">SQL reports</a></li><li><a href="/web-data-toolkit/diagnose-a-traffic-drop/">Diagnose a traffic drop</a></li><li><a href="https://github.com/heliacon/web-data-toolkit">Web Data Toolkit on GitHub</a></li></ul></section>
+<p>Find out why your Google traffic went up or down. It keeps your Search Console data in a database you own and the SQL is already written, so you can run it yourself or let a coding agent do it.</p>
+<ul><li><a href="/web-data-toolkit/quick-start/">Quick start</a></li><li><a href="/web-data-toolkit/example-dashboard/">Example dashboard</a></li><li><a href="/web-data-toolkit/diagnose-a-traffic-drop/">Diagnose a traffic drop</a></li><li><a href="https://github.com/heliacon/web-data-toolkit">Web Data Toolkit on GitHub</a></li></ul></section>
 <section><h2><a href="https://github.com/heliacon/robots-txt-corpus">robots-txt-corpus</a></h2>
-<p>robots.txt of 267,053 domains from the Tranco top 1M, fetched 3-4 Sept 2026, parsed under RFC 9309, as SQLite. CC BY 4.0.</p></section>
+<p>The robots.txt files of 267,053 domains from the Tranco top 1M, fetched on 3-4 September 2026, parsed under RFC 9309 and saved as a SQLite database. CC BY 4.0.</p></section>
 <section><h2><a href="https://github.com/heliacon/claude-skills">claude-skills</a></h2>
-<p>Craft: 40 skills and 17 agents for Claude Code, covering planning, engineering, testing, security, operations, design, product and growth.</p></section>
-<footer><ul class="links"><li><a rel="me" href="https://github.com/heliacon">GitHub</a></li><li><a rel="me" href="https://www.linkedin.com/in/petedainty/">LinkedIn</a></li><li><a rel="me" href="https://medium.com/@petedainty">Medium</a></li><li><a rel="me" href="https://orcid.org/0009-0009-1796-5064">ORCID</a></li></ul></footer>
-</main></body></html>
+<p>40 skills and 17 agents for Claude Code, from planning and testing to security and design.</p></section>
+</main>
+<footer><ul><li><a rel="me" href="https://github.com/heliacon">GitHub</a></li><li><a rel="me" href="https://www.linkedin.com/in/petedainty/">LinkedIn</a></li><li><a rel="me" href="https://medium.com/@petedainty">Medium</a></li><li><a rel="me" href="https://orcid.org/0009-0009-1796-5064">ORCID</a></li></ul></footer>
+</body></html>
